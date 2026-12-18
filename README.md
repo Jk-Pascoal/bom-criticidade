@@ -1,5 +1,7 @@
 # BOM Criticidade — Priorização Analítica de Materiais Industriais
 
+[![ETL tests](https://github.com/Jk-Pascoal/bom-criticidade/actions/workflows/ci.yml/badge.svg)](https://github.com/Jk-Pascoal/bom-criticidade/actions/workflows/ci.yml)
+
 > **Sistema interpretável para classificar materiais críticos considerando lead time, custo de parada, consumo anual, risco de substituição e cobertura de estoque.**
 
 ---
